@@ -1,0 +1,222 @@
+{
+ "slug": "tema-administracion",
+ "title_es": "Cuota de administración",
+ "title_en": "Condominium (HOA) fees in Colombian rental listings",
+ "desc_es": "¿Cuánto cobran de administración? Avisos vigentes de arriendo que informan una cuota de administración (entre $20.000 y el 60 % del arriendo, para dejar fuera errores de digitación). Cobertura: país, ciudad, barrio. Fuente: Avisos recopilados por Aptología.",
+ "url": "https://www.aptologia.com/estudios/temas/administracion",
+ "links": [
+  "https://www.aptologia.com/estudios/temas/administracion",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "estudio",
+  "nivel",
+  "lugar",
+  "nombre",
+  "segmento",
+  "administracion_mediana",
+  "pct_arriendo",
+  "arriendo_mediano",
+  "avisos"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Cuota de administración [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/temas/administracion. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "administracion.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion",
+   "rows": 380,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__armenia.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/armenia",
+   "rows": 6,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__atlantico.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/atlantico",
+   "rows": 4,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__barranquilla.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/barranquilla",
+   "rows": 43,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/bogota",
+   "rows": 94,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__bucaramanga.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/bucaramanga",
+   "rows": 12,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__cajica.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/cajica",
+   "rows": 12,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__cali.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/cali",
+   "rows": 8,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__cartagena.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/cartagena",
+   "rows": 27,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__chia.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/chia",
+   "rows": 12,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__cota.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/cota",
+   "rows": 2,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__cucuta.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/cucuta",
+   "rows": 7,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__cundinamarca.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/cundinamarca",
+   "rows": 3,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__el-retiro.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/el-retiro",
+   "rows": 3,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__envigado.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/envigado",
+   "rows": 7,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__floridablanca.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/floridablanca",
+   "rows": 8,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__ibague.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/ibague",
+   "rows": 7,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__la-calera.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/la-calera",
+   "rows": 4,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__madrid.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/madrid",
+   "rows": 6,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__manizales.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/manizales",
+   "rows": 6,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__medellin.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/medellin",
+   "rows": 18,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__mosquera.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/mosquera",
+   "rows": 3,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__pereira.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/pereira",
+   "rows": 28,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__piedecuesta.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/piedecuesta",
+   "rows": 2,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__puerto-colombia.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/puerto-colombia",
+   "rows": 2,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__rionegro.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/rionegro",
+   "rows": 10,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__sabaneta.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/sabaneta",
+   "rows": 3,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__santa-marta.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/santa-marta",
+   "rows": 11,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__soacha.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/soacha",
+   "rows": 6,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__sopo.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/sopo",
+   "rows": 2,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__tocancipa.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/tocancipa",
+   "rows": 4,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  },
+  {
+   "name": "administracion__zipaquira.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/administracion/zipaquira",
+   "rows": 9,
+   "header": "estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos"
+  }
+ ],
+ "nfiles": 32,
+ "nrows": 749
+}
